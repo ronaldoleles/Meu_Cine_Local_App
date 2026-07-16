@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+    <title>Meu Cine Local</title>
+    <link rel="stylesheet" type="text/css" href="css/style.css"/>
+    <script src="js/main.js"></script>
+</head>
+<body>
+    <div id="background-image"></div>
+    <div id="overlay"></div>
+
+    <!-- TELA: HOME -->
+    <section id="home" class="screen active">
+        <header class="home-header">
+            <div class="logo-badge">MEU CINE</div>
+            <h1>Meu Cine Local</h1>
+            <div class="title-line"></div>
+            <p class="subtitle">Escolha uma categoria para começar</p>
+        </header>
+
+        <nav class="menu-nav">
+            <div class="menu-cards">
+                <button id="btn-filmes" class="menu-card" tabindex="0">
+                    <div class="card-bg filmes-bg"></div>
+                    <div class="card-content">
+                        <span class="card-icon">🎬</span>
+                        <span class="card-title">Filmes</span>
+                        <span class="card-desc">Assista aos melhores filmes</span>
+                    </div>
+                    <div class="card-glow"></div>
+                </button>
+
+                <button id="btn-series" class="menu-card" tabindex="0">
+                    <div class="card-bg series-bg"></div>
+                    <div class="card-content">
+                        <span class="card-icon">📺</span>
+                        <span class="card-title">Séries</span>
+                        <span class="card-desc">Maratone suas séries favoritas</span>
+                    </div>
+                    <div class="card-glow"></div>
+                </button>
+            </div>
+        </nav>
+
+        <footer class="home-footer">
+            <div class="footer-info">
+                <span class="app-version">v1.0.0</span>
+                <span class="footer-separator">|</span>
+                <span class="app-name">Meu Cine Local</span>
+            </div>
+            <div id="clock" class="clock"></div>
+        </footer>
+    </section>
+
+    <!-- TELA: FILMES -->
+    <section id="filmes" class="screen">
+        <div class="screen-header">
+            <h2>Filmes</h2>
+            <div class="header-line"></div>
+        </div>
+        <div id="grid-filmes" class="catalog-grid">
+            <p class="loading">Carregando...</p>
+        </div>
+        <div class="back-btn-container">
+            <button id="btn-voltar-filmes" class="back-btn" tabindex="0">Voltar</button>
+        </div>
+    </section>
+
+    <!-- TELA: SÉRIES -->
+    <section id="series" class="screen">
+        <div class="screen-header">
+            <h2>Séries</h2>
+            <div class="header-line"></div>
+        </div>
+        <div id="grid-series" class="catalog-grid">
+            <p class="loading">Carregando...</p>
+        </div>
+        <div class="back-btn-container">
+            <button id="btn-voltar-series" class="back-btn" tabindex="0">Voltar</button>
+        </div>
+    </section>
+
+    <!-- TELA: EPISÓDIOS -->
+    <section id="episodios" class="screen">
+        <div class="screen-header">
+            <h2 id="episodios-titulo">Episódios</h2>
+            <div class="header-line"></div>
+        </div>
+        <div id="grid-episodios" class="catalog-grid">
+            <p class="loading">Carregando...</p>
+        </div>
+        <div class="back-btn-container">
+            <button id="btn-voltar-episodios" class="back-btn" tabindex="0">Voltar</button>
+        </div>
+    </section>
+
+    <!-- TELA: PLAYER -->
+    <section id="player" class="screen">
+        <div id="player-container">
+            <video id="video-player" autoplay controls>
+                Seu navegador não suporta vídeo.
+            </video>
+        </div>
+    </section>
+</body>
+</html>

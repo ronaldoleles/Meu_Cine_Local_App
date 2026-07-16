@@ -1,0 +1,542 @@
+<Signature xmlns="http://www.w3.org/2000/09/xmldsig#" Id="AuthorSignature">
+<SignedInfo>
+<CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"></CanonicalizationMethod>
+<SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha512"></SignatureMethod>
+<Reference URI=".git%2FCOMMIT_EDITMSG">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>z9pUxDueIvDFRBKKqNIBzikGzRe5MLgNiBiVo6Cplsxti+YYbqj1ZoJlKmbGIvyB9KLZXhBC5Qah
+10jJb0Jt8A==</DigestValue>
+</Reference>
+<Reference URI=".git%2FHEAD">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>drGZ8b/9xtIVR4lUMbD4XzhX30ACJcvRrlXn3tCXhqikThyyHx/v9JUc9XyJMEOgvmltyw5PV1ik
+1ggagz62zw==</DigestValue>
+</Reference>
+<Reference URI=".git%2Fconfig">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>jAhqZkPHjGQmXv+yqIZxL/mMNAaoDx/YjWscawlpNVWV6HK4sE3QsmqKKSMMzTxJWHSH3Ug0ElWw
+K7w0HxnaXw==</DigestValue>
+</Reference>
+<Reference URI=".git%2Fdescription">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>9+FS91sSTD4cXRLwBCdynZ7sTiwb9w12BkQKZgDQAzZ+sXgzHnWrl2phSW55wsgiAghJ0o/9FwlG
+OXuTRhG0cQ==</DigestValue>
+</Reference>
+<Reference URI=".git%2Fgk%2Fconfig">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>p/SwjTIuQTsb3e12xo8aQGJgixZ9lGYVERs2l6SebLKgceBWpVYcOs74kcFy/m+qDqwd3aCnybLa
+U+s5Onkmdw==</DigestValue>
+</Reference>
+<Reference URI=".git%2Fhooks%2Fapplypatch-msg.sample">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>U2zOgE2E4lgTmT790kBTe1LQDOnNzs8ZgvhQltVqUhKQEEyCXACzcLJ1IgGVKpYWo/TijF0npbTk
+hCEBov+b7g==</DigestValue>
+</Reference>
+<Reference URI=".git%2Fhooks%2Fcommit-msg.sample">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>1rt/p0f0YlrfGHf1RlZcvoEsp91BaPfpBo5nMlVdhzfrpUlUbPWUZknj843oLRc6r5wWCkyflEVl
+Uli0xflV6w==</DigestValue>
+</Reference>
+<Reference URI=".git%2Fhooks%2Ffsmonitor-watchman.sample">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>UWhkPBdo7INVSpBmdUUHp4G20UJRpGpGkiLUYu/GyoenLJBnkVTopyM0nJHndysyrJsI3+MTze0O
+4KbxeIUHng==</DigestValue>
+</Reference>
+<Reference URI=".git%2Fhooks%2Fpost-update.sample">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>RzrRJGQlcWVidr+Duf9jqxgE08I6W9rlI5HG9wqJSEmsYMEMnTHe/zk4kizoO2ix5gwRWSu/fqUD
+9KzTmWjO+g==</DigestValue>
+</Reference>
+<Reference URI=".git%2Fhooks%2Fpre-applypatch.sample">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>y3iqfpucFG5dtl2G3YPwTitpQqBvq1DHBKD9kAaD87atEWTnSv4vJn9tqRzf8LmrB3E+Es78b410
+G13xlPT9pg==</DigestValue>
+</Reference>
+<Reference URI=".git%2Fhooks%2Fpre-commit.sample">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>T+1oS34mL8hHYQymRgdPykXDxnfEDY+2x65SK5yKm+cye0Glm0VQzq3UHt9X7F7QfldeAtvGwAOV
+HhgirD3dWw==</DigestValue>
+</Reference>
+<Reference URI=".git%2Fhooks%2Fpre-merge-commit.sample">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>5NwgRJT1Bi76MDKwDGRwek84l4BASCUBs+CF8HHj7lqXN9U35qUgAs606+K/4J5VXF2WlYHoCz66
+KpIgFcZ5YA==</DigestValue>
+</Reference>
+<Reference URI=".git%2Fhooks%2Fpre-push.sample">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>zJi74OOGXiAjrwRBbhBonjrs0/OSjPkMKswNPXMGOIiGd5AlyJZ8jqGYrx9P4p0Wxl1OHVRseo+l
+E/W6ffFoUA==</DigestValue>
+</Reference>
+<Reference URI=".git%2Fhooks%2Fpre-rebase.sample">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>ANIdXXI4bD2bWhw2uoUgH3MFVqgpXUNTr1SveJKrgQENQq/yCewf2mHFTk3aNzfOpf2mTwnUDOUA
+SuKCOVZQJQ==</DigestValue>
+</Reference>
+<Reference URI=".git%2Fhooks%2Fpre-receive.sample">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>7gjBH6t+iWsuCcJBlUunZAM4sSx1zYBA2vBTwxsvIiNteg3qxzb4nTBSNjEv209WCjjU2N69zJ3N
+0jstl1kH1Q==</DigestValue>
+</Reference>
+<Reference URI=".git%2Fhooks%2Fprepare-commit-msg.sample">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>UOyKDdmEJ+gKgqjYzkRGKoRYduFZTJ0OiUg86aiqrWFu3qDlxFwbtp2P5/UgxvImDW+jUNd7QAiZ
+w643XpZb+w==</DigestValue>
+</Reference>
+<Reference URI=".git%2Fhooks%2Fpush-to-checkout.sample">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>WG77aiBvc9ipRWEmYVOmJOJ1ODC8QxooO+2ZjEasAKnfSZXd/QqoUrGiK0ZyyA8sM87j/i4zIeOS
+/0zvJtv3Xg==</DigestValue>
+</Reference>
+<Reference URI=".git%2Fhooks%2Fsendemail-validate.sample">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>oZ27wu9sNnqtv7kArljDd9iKybbArG3knJYtRNmTQYh19kFD3v2la66NBpfc0Vviko0yqndQjTlY
+dp8YpKUxVA==</DigestValue>
+</Reference>
+<Reference URI=".git%2Fhooks%2Fupdate.sample">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>vjeAl0WJ0G7dum+gqhWj49/jkOKCehpq5cuD1qxH5575sbu1PwZzcvjccNsDUNN3DnhTf9PP5zQg
+D/gk7KTK2g==</DigestValue>
+</Reference>
+<Reference URI=".git%2Findex">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>yiBgyqThWoEx3GK/TT1GN6jdRIReP/fSzALMfwA6x6eCtMGL2TBqKI+jlA/2O/iI4HK8UaX3CzTI
+nkvY29aoCw==</DigestValue>
+</Reference>
+<Reference URI=".git%2Finfo%2Fexclude">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>mCjG7N+RvxF0FuF/TunK7i4eN7b7ALn/BANazhejCJudCiXGuqEEbA4cYtPaiIOOj8p06oKXPWuX
+WQX95Y8wcg==</DigestValue>
+</Reference>
+<Reference URI=".git%2Flogs%2FHEAD">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>GQc3yl+yirx0sCPlCiVgbDrZIfnN5eJDUkVu3QBn9JyotTlGvyc5l5Q6fbkLseVsjVciHAVN9/l8
+Gm2bS3om4A==</DigestValue>
+</Reference>
+<Reference URI=".git%2Flogs%2Frefs%2Fheads%2Fmaster">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>GQc3yl+yirx0sCPlCiVgbDrZIfnN5eJDUkVu3QBn9JyotTlGvyc5l5Q6fbkLseVsjVciHAVN9/l8
+Gm2bS3om4A==</DigestValue>
+</Reference>
+<Reference URI=".git%2Flogs%2Frefs%2Fremotes%2Forigin%2Fmaster">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>KC98iDjhiNexlJira6ZL4SD0ovfIcfNkXpvGlt4XRu8P8wj2eBWJhIydCwsx5zFjgkJYw9713n28
+r1kkUypQyA==</DigestValue>
+</Reference>
+<Reference URI=".git%2Fobjects%2F05%2Fbd71b6ec2c1982d1e8a5653073281994564ae8">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>rkyNMBK1NE97/qj7ogMNyRsxmBqim1TOPPykinFotnQZ8bA/YlGmUPGAbMwKSjMRSHWfoaWczAfD
+2D1y3pk6Hg==</DigestValue>
+</Reference>
+<Reference URI=".git%2Fobjects%2F0b%2F2db1eebee543cdcf8baf2a9c8529e453014a70">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>WI18zeSga/OpDCYjOFT86mdETaMFnGxqcJpLb9YkWcPHYQFtveyJeDo9fhxAEDdccURnREZyBpuN
+Tyizw1GybA==</DigestValue>
+</Reference>
+<Reference URI=".git%2Fobjects%2F0f%2F2689d7c74cc11a2ea86ddfa84698bc07df5a9d">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>4kHu3zRsn3Nv8M2YbGjAOCQK7SAYttWXaKWk5RIFoFnTJf1esILJ5fSGjyhg2T1NKRk5+bEfhUCb
+P6rvv0keLA==</DigestValue>
+</Reference>
+<Reference URI=".git%2Fobjects%2F12%2Fd6cb4448955c248325d8c8f0d67b663d66fc40">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>Oi8sJ9rR1F4B0dckLdUTk0zm/57owi2H8cRuW+eAK7eRFogxDMHnioGZYFBYPb2CGlQ7k6KOmKDd
+5Fa3BbDmlQ==</DigestValue>
+</Reference>
+<Reference URI=".git%2Fobjects%2F15%2F3522bdab834f61d8a5a1c679744662ac70b414">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>32fqynGs1mC8LPkhr1OqxyaS12QkodZHxYvV6FTtjWlDfqJlOIuA5uHHphWVpooeWB86rk9S3KsX
+ln8jKjRNEA==</DigestValue>
+</Reference>
+<Reference URI=".git%2Fobjects%2F15%2Fca87b2f365e37a66388a1c2fd3657fefc87901">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>bdDoMbQum36/iIT+qODaZaXVrD2k2xN1jtEYmRw+o7o+XGfFJF0okSxz2MXYLA6cTmiGAVuep/jA
+JJKtkb7rxA==</DigestValue>
+</Reference>
+<Reference URI=".git%2Fobjects%2F1d%2F8e8c2c8d58b0c05ea8f750edb0abfa192c24c1">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>wpkSeQS+z4a5mAs4lq73WjbEGFiAuUgFjCSaXreZ0HMQsLZ0L1Onc+ebc5AoWPOkwK4oP11lf2aw
+KKGK60I4lQ==</DigestValue>
+</Reference>
+<Reference URI=".git%2Fobjects%2F23%2F86351522759e2a0b051a0cb0e4b35a56dff088">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>YiraHssjLWTE798HO9heK3N/ehuKxUDsnwFkKMBY+kWMOjA+WdvbtYinMHW75Ad7oKKRSb5VTbH0
+Sg2hYA3b8A==</DigestValue>
+</Reference>
+<Reference URI=".git%2Fobjects%2F23%2Fb2a7e98ebc641d67ebe8ddd6d8e12d05e35448">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>RxxbNb/MlftlwunfQPXjZnlVzTO+n3PEt9eWPoDBRLa86rzLV3xKZlNjlAXEYozQHLkvsMvZR5iS
+ZOEtXRPVmw==</DigestValue>
+</Reference>
+<Reference URI=".git%2Fobjects%2F24%2Fa73d59be27e30d4ef77582dce81bf9b2fff0c1">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>t4rpvXqX0Q99QFpxSL5kb0DNKzLw0YLyA78OM0WJ/RVXnQ4FNC718sAHpmMDXBxR9NR2xt9eAfJX
+PyWv3ZEFHQ==</DigestValue>
+</Reference>
+<Reference URI=".git%2Fobjects%2F33%2Ff81de4e5c6df8d7c74d22b8c8ebe019f153d69">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>+LNHsyJhu8hBRdluSyRComSu42glqEV5msKUb8eue+lM9Q1SE0xRgryuT6xky2WnZ0V5Ynh5e4qC
+Dg7MTDaasw==</DigestValue>
+</Reference>
+<Reference URI=".git%2Fobjects%2F34%2F22a56e1c6cd8e662dc3152ffe6599b12a5908c">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>XIkTdAhljbAmymZlJD/5x4pCDluJ7zEX2sI1KXs8ouIliPlXOewqgamAkTORJ5fuPNqSjSJnycj/
+NS9PDM3T0A==</DigestValue>
+</Reference>
+<Reference URI=".git%2Fobjects%2F3b%2Fd5d0a4803967bc0bf72a7dd66d7e292ed2e586">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>RwV/EqNaZMcunMbHXN41HJgQnmf73X1+q+WsYYD2TYaGM+zpISFswED1aEuQFNFdCcjVbI5fNtQH
+vNVhiLdH/w==</DigestValue>
+</Reference>
+<Reference URI=".git%2Fobjects%2F41%2Fcd0e6084d1779908c50262f4e77e23c3627c61">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>tde0ExbCnkfMezB7VZL/eJLBCMSFmWfm2udXSuZtDeEbL/ziavKhjQMw5qKSNK8Lo9lQAiOwwoEk
+Rw9WFd1JvQ==</DigestValue>
+</Reference>
+<Reference URI=".git%2Fobjects%2F45%2Fb47622ffe135217516a2425d50bcc7c07e6c04">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>Wqw+/posSGqeF9SZGAZxVr69NX9nn7DalvYZs/xUxKhcorv/funf13q2oDIQzTpUEF0gZHOY5ok8
+6dLBPrc1/A==</DigestValue>
+</Reference>
+<Reference URI=".git%2Fobjects%2F47%2F063eb218e771634d2a30b2b248cf928d506849">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>zqTYPdHs1ENLkjkBEb30/4NJnn6/cr9Z8VKmRSn23Vb2A0+Pg+A4h6mFe1b0qQfVGXfz07SInyde
+tCCxl4lTeA==</DigestValue>
+</Reference>
+<Reference URI=".git%2Fobjects%2F56%2F202d015fbf97911abeba01ced3a45e5685190a">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>GiAPnhR9Cfdst379HxEDpTnPaUKjqEDxFZzh06jT8fYVmjWkAi+GN3/v0g/4gju2ULcwd+RYMJv4
+wHDG4RTbNw==</DigestValue>
+</Reference>
+<Reference URI=".git%2Fobjects%2F58%2Fdefeda0d6a02e50a2f00c705d6e10a4f2eb9fc">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>URazI0al4AWI5UNumzCkyTeirvzQPe3gzn/bB7O3P6OKfgQPtaOv4e4BfWu8seyqI9Myb4Is3wD6
+MWJwtj0WPg==</DigestValue>
+</Reference>
+<Reference URI=".git%2Fobjects%2F59%2F7a8f5790b35ef65904ac712654a4ae90cd299b">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>+fKgoUCgAAz/pFCJGLUF7Y4OaMvR9nvC1lHkmeVpc9nwsvFkaKkiC9GS5/4/i1/e4u1Oa1/lgnCL
+UQml9Ubw5g==</DigestValue>
+</Reference>
+<Reference URI=".git%2Fobjects%2F5a%2Fda1fc8297130bb982068b188d515f2810629e8">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>HZjlQgkOf48XpHbn4b8sIM9IoHyyO5o7ZXDIiixwugLsnfHz9QTlg21od9CAs9ryF2Gd9OWSjSQJ
++9D1uBB97w==</DigestValue>
+</Reference>
+<Reference URI=".git%2Fobjects%2F5d%2Fdc6bd5f24cf4e67a53e20384dfc868809d10b3">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>VLgli7cw5IfmTSpTyqPXbe7gN1bWPdWEVbxF5h+Zg4KkVBz/bRgpLVmGBZUL6RbZuASUvFK8YR5s
+RlP3EXtYMw==</DigestValue>
+</Reference>
+<Reference URI=".git%2Fobjects%2F60%2Fc83d8c7e96e7b3718ae9b9242fda028d8c4ee7">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>cgroR5KwlezWVTnMVys4/O7WsZQp9a2PNkdTVC9sfd41pBwC1cQoC7azwgGjjXNeVHNEGiOb+HPB
+W1uce6gDNQ==</DigestValue>
+</Reference>
+<Reference URI=".git%2Fobjects%2F64%2F26f0a8c3f2d980d58e34569646b6202cd9de7b">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>1GwMl5BEgxM/6l0KTnX2jvIcyAF33hxOh0+4mHONoZ3yr43s6MGpqyX+ey9yH4txXjF0M0bj4xzL
+cAahAXYxPg==</DigestValue>
+</Reference>
+<Reference URI=".git%2Fobjects%2F64%2F7c3f9f4e521485471d6480f8ba8bdd53f851dd">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>UbjgX3uxsAUAOaxVwXasO1e4uB3d6iAFEs6mnS7MHUzh1innHznAJMQQYTMM0U3vVaFu7Xc+Aql6
+Y3j9GQslQA==</DigestValue>
+</Reference>
+<Reference URI=".git%2Fobjects%2F6f%2Fe2488c6c4d02ff90798d370cf712e032ee0445">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>fKgqKg7s0q6OCYiOYXwR0PNBTAe5kv3fmWAiUCYgsJByv/u4hHS3JHpgS+fAiL5ViNSIge64XGjj
+M263nfBprA==</DigestValue>
+</Reference>
+<Reference URI=".git%2Fobjects%2F71%2F2c51da01dfcf13260f08289c78d6cca553bd73">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>O5QrrJ/wZRZpHcW/gPcHNX6aYnXhaVij0oVjQ8aYytiLUIrGrw3bHxlFvo91Ibd4ynla33zHR+mD
+dNpWLUccMw==</DigestValue>
+</Reference>
+<Reference URI=".git%2Fobjects%2F74%2Ff03ebb36bce48813c69d92f3cf5db975e71f8f">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>X5cinckzg7J+/wsjYFBJ7aXam334D5QFPY1tQIzuZsHI8jCtNyGFZslasKayC6nugH3oJriN8Vwx
+c2S85MVNQg==</DigestValue>
+</Reference>
+<Reference URI=".git%2Fobjects%2F7f%2Fb0fca96cc4b37497e0bd12c5e72ab2c7d2452a">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>qPQ4XN9Bfio/9iEXAWaWiUqamOtzVembHnhApbNhzI/ghaNJkN2NbnUlukr2JfpgiS56QvtBPWoa
+QwOiFV62pw==</DigestValue>
+</Reference>
+<Reference URI=".git%2Fobjects%2F82%2Fba0f33759fadc930b6076fa8def7d1446fe17b">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>wTYnZp+VxbeCtiqQtrV4UbAI+qh2Dez00rnw3sM3wZNnf7hvvvEoD8hJmJpcenF6r4IIPB4UYHAS
+JHw6Pz9F+Q==</DigestValue>
+</Reference>
+<Reference URI=".git%2Fobjects%2F8b%2F9a5eea234e83f0373a7230ae0ff2feebf10dfb">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>x2m9e73Vj+Fbs6ikOdVmSPiizyl/TMPVqiRuXYW9HvmFTi/DU0EdxgxOjXXTPDlzweuCGAO0JzVb
+du2IsJgBlQ==</DigestValue>
+</Reference>
+<Reference URI=".git%2Fobjects%2F8c%2F3f9fc0c1cdc6067a104cffe23e826b2feb7e2a">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>EI75bJGmW5Xck+4Hr6xxp+WmADx+X77z85vQPflXeoq3q+Lb+SoxNBWOHRv97ZOrqcy2DvcN35EQ
+8VtA5WoHZQ==</DigestValue>
+</Reference>
+<Reference URI=".git%2Fobjects%2F97%2F65b1bda7e5bddf0925555ab204b887a873bf24">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>CLj9eTKzZhHSHA04AwjkGZUUS0OqCxT80ij1+YD/Y64YjnjmKe+YguB3LioQDxupYoTZmZaF2JlJ
+7mYVxZRIng==</DigestValue>
+</Reference>
+<Reference URI=".git%2Fobjects%2F98%2F1b857a107bf601cd3000153d561a1b7aa480f6">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>JQiToCQ19twfZLvK1eQrLmqSb2C1tIwU4DZLhz54oVT+7eL7iAvu0Msj0VmBhxeugNk6eEZdnlZY
+Qs3cHHKsKQ==</DigestValue>
+</Reference>
+<Reference URI=".git%2Fobjects%2Fa6%2F00f6609f81a2910ca78bb4c4d74af8fcff1360">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>iYUyKeF91xd+tzxyOj3jMZDANr0rJr2FRY4gj2OwxOJwkElQKw0MHyOAaD5NeOM5NFA6tEO4/gK8
+O7U4PkCP3w==</DigestValue>
+</Reference>
+<Reference URI=".git%2Fobjects%2Fa7%2Fde44cdd6dbf69079739170b13f7806ff758b32">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>Ot0DdJ1CpJkC/QytH0YSC2gj0loTAU7V7OYyC0uESyh/P1/7mZP5pG2Gu5NUUvQzMVI/eibJ5m/c
+hu12UavUrw==</DigestValue>
+</Reference>
+<Reference URI=".git%2Fobjects%2Fad%2F4446f99417374da9aa01227cad2ba40354927b">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>WVkhTDO5Amd5n9H6P8uH59OKfeYVr/WK35vav6kuy2KcSNcE1R8WYS+a0HO6R3FUtToQlK3FvCrG
+wVqx2T/FzQ==</DigestValue>
+</Reference>
+<Reference URI=".git%2Fobjects%2Fad%2F6a8e0015dfcd8d0c35b1c8743b1b479ca964e5">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>g634FdG6vpkzEndZ/IUpkXM3cnmFMcapBXLBVS0zc/0Vc/J3ts5fujwOTPlEyLKmeO8wR/5NvYLo
+oxfrjLCMew==</DigestValue>
+</Reference>
+<Reference URI=".git%2Fobjects%2Fb1%2F45d01d15cf90eb0eae223873538db448ec80f0">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>IzbAHP8A1gCfSwrghjZNHEi697FOqcPwN5uFzCePzFg1W6PrWweFukltOb/mmb50ayFKtVshCqHj
+hhrAym+uCg==</DigestValue>
+</Reference>
+<Reference URI=".git%2Fobjects%2Fb1%2Fd6ea717a389b6ae89ca2b24fdbee6c1fe0311a">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>sRfaqkxeXaNgmbezfXeRszSFlD8OHIp6R+SgxXG/WVkOgJbrv9w+dccktDYw1oZVpmQK64cLWct0
+oOW4s5OzlA==</DigestValue>
+</Reference>
+<Reference URI=".git%2Fobjects%2Fc1%2Fc6df26453f34b00ba001f80a4217d33a8a2a6c">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>wI0OET3ssuL6QB2zHoWNf7Fu/ZtALUWhhDfhYFOyOhl7m/AbErLdgUKMkW0M85OU8c0jZ5GxtDg5
+jgzv8zk3SQ==</DigestValue>
+</Reference>
+<Reference URI=".git%2Fobjects%2Fc3%2F8e5fa5110b602270d8017bcfd667d8bba5a46e">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>iube9oXraJiHIBUNhoJhYzygVFIzBrJpEy0YVmKcNIPost85dLO42LK9qlZQFehsM1m9Z1Czmzm+
+IWsfOz3AxA==</DigestValue>
+</Reference>
+<Reference URI=".git%2Fobjects%2Fc4%2F87c068cae1a73c7bf7239555c1329610507ec9">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>w42LFlWQJuOx/27OP6WvYcfD0m1krIHAPfFDL2FARC57PtvbzbxuzNHWeoW2MQVfdd8uXgb2H9l0
+QDdZa3i/eg==</DigestValue>
+</Reference>
+<Reference URI=".git%2Fobjects%2Fc9%2F9baa13db365ffd44a6ec5efee3ff30084c81ce">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>aPNDNLZkDthXJKx/LJZ1cLIcNa7JukLGavmUxRfhsvc9QH832B7RfLcWFS9ZXmwaz3xjacTMQdhR
+dEN2tL2Fdw==</DigestValue>
+</Reference>
+<Reference URI=".git%2Fobjects%2Fd5%2Fceaba6aee94c6951dda574e843eae6f4ed2ba8">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>Cc5DEHmMUZjv7Qb5hXLlxf0MXQaQm3/M+iEvUk2UlUyTpFudVUpjTIDldvFm73u3IA4+5yjniew6
+VtZGiC1HWg==</DigestValue>
+</Reference>
+<Reference URI=".git%2Fobjects%2Fd8%2F34d96a463f19a6b193f1776843e63b03d2fd11">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>o0txw7bkALD3OUK9FYZ2cCbaIoRIw/r1vQ4/aSgB/pSzMjmAfuR0DBV+YWwOr+CTaNG6unX5iLhE
+I3hO5OMpBg==</DigestValue>
+</Reference>
+<Reference URI=".git%2Fobjects%2Fda%2Fb797a72609301bfc8fbbda3b2f8439d1ed5cbf">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>JO/skYp/uelMVYTH3HdmKdd1Mg1qA+lh/pwms4XC6EBlaoH6xcl7AMrNcpQI3x/hDX2N+HFIihIP
+D4GwcscXRw==</DigestValue>
+</Reference>
+<Reference URI=".git%2Fobjects%2Feb%2F46d15e0025d8063f9862396902688759a9ade4">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>CRf3rBMq7T0H/N1xTtmj4s8ilQmDipgmvXBbgc5Q/HjoylE9T0thnDj+ZxcPz2pseAN/Wgg1nV7l
+42eJ5aGDFQ==</DigestValue>
+</Reference>
+<Reference URI=".git%2Fobjects%2Fec%2F1106ece152aed59e262fce8a69383a086d98b0">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>43sgylSkZT8KzThubXvQzNk18T0oe2OeKtZnNH3UxELxBYr2c+uDv9fi47D8nvmO0mOKmFekbl8x
+ib1a7xNSuQ==</DigestValue>
+</Reference>
+<Reference URI=".git%2Fobjects%2Ff9%2F93ed47f1e0797fe6b5882016223112f5e78599">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>/Dkh5LWuqo/Uo7ZbO4rg7su/PFrAFsIuM7CcMj2xHNsAVt91MfYTYcuEvbQU2a6sHpIZmMy3ff/e
+fH8s0ORs6Q==</DigestValue>
+</Reference>
+<Reference URI=".git%2Fobjects%2Ffd%2F91f6f0fbcbbde785f7a2db0182828b29c4350d">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>qm6vM/6/jLcZBrMhV2GgdVP3U23I0vhjqgkPBa2OoWNaWoBb6WcO+PUodN4x+YaWWnlaNpCvi1o5
+ckK/PKippg==</DigestValue>
+</Reference>
+<Reference URI=".git%2Fobjects%2Ffe%2F9c09cf6e73509241b2f35c13b93a616d3fc17a">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>8tDKXN351K9Znxa1Z3NqDeE3E+Eoah+SFXsTb/IQSNASx9p7qDKksrQACs4sD8TpIH+HxKf9dQD6
+QHimzAnIjA==</DigestValue>
+</Reference>
+<Reference URI=".git%2Fopencode">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>+bVJClMwv0tAzmC0y8UZ3Tc3FiaY3/HlrSHL+MEbL9PESU1bIEDqvN8chyhM3SjLa4iRAHLOW9lu
+kgihT1DAhQ==</DigestValue>
+</Reference>
+<Reference URI=".git%2Frefs%2Fheads%2Fmaster">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>9UHumLeRcawlSAgEYGnwbTLYk+9MtGFG8az3kNDA0L4gBGdVEoRgLoSN3f35HHHFMVO7lBTfJP6Z
+L86QVVkBBg==</DigestValue>
+</Reference>
+<Reference URI=".git%2Frefs%2Fremotes%2Forigin%2Fmaster">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>9UHumLeRcawlSAgEYGnwbTLYk+9MtGFG8az3kNDA0L4gBGdVEoRgLoSN3f35HHHFMVO7lBTfJP6Z
+L86QVVkBBg==</DigestValue>
+</Reference>
+<Reference URI="Debug%2Fmeucinelocal.wgt">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>1z7P+BQAHlb8pB9WYH3BIThC0AkGjKwDkkmo+BGYhaoZ+gGLvM+hwsLSf0I3JWVelLY4fH2JRlv6
+qGoEm0nHMg==</DigestValue>
+</Reference>
+<Reference URI="Debug%2Fprojects%2Fmeucinelocal%2Fconfig.xml">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>CEJeAzvFC7T4713Z9Y7728H69wwa84ATyymjFYaxLY3jwNX1SCQ55qYEaI1x1tnzUHyPQUS2DYyD
+IQ9k0lvnIg==</DigestValue>
+</Reference>
+<Reference URI="Debug%2Fprojects%2Fmeucinelocal%2Fcss%2Fstyle.css">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>q+GcTxV5qgOUAIY9FT3+p666YT+uLUtQ/R0uWQpFhDIFwK1HtgttkjpUfrtSgWQ0QN6ok2mleREl
+vmpb5yX/5w==</DigestValue>
+</Reference>
+<Reference URI="Debug%2Fprojects%2Fmeucinelocal%2Ficon.png">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>BTGBG483ma/3HgWnreWF2xbdzr4F0gTRWjwxoSV+7kKBWt4UJTuv5WE4DhKdU4in2kwn/55O/qPD
+bNc/wgCuGg==</DigestValue>
+</Reference>
+<Reference URI="Debug%2Fprojects%2Fmeucinelocal%2Fimages%2Ftizen_32.png">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>7f1YiHBQcYjx42nqKzb4/Wz8pc8TtcA+Qj5X50iM8bfGp4Dm9VHa0pNhEIYXFYjH+WDhKPIoFYNG
+FD4iefxLsg==</DigestValue>
+</Reference>
+<Reference URI="Debug%2Fprojects%2Fmeucinelocal%2Findex.html">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>bo1aqGJ5Gc2u5K+0Wcshp24ghLtJlXf5NdqbK0CZJ5ZA5F7LhJI1kwlWF3cIRuzZJOMtXikQOO3e
+rejK+wL9qQ==</DigestValue>
+</Reference>
+<Reference URI="Debug%2Fprojects%2Fmeucinelocal%2Fjs%2Fmain.js">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>+FQhqgfADDbrr7YV8XVfa788qt8n8fF/Ff4KQRbrUQ3BAPDwMGAnsU6LgfK1pxldaLtIes94a7m4
+oLwHjKRAvQ==</DigestValue>
+</Reference>
+<Reference URI="README.md">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>gqnY9fNPN0R/TeaooFvJD2CwjaiwVQg/QyHTMlzzGUZv9laajbcrta4uikSwPHkuYfkyzPVrXXdJ
+SMGc1YNcEg==</DigestValue>
+</Reference>
+<Reference URI="config.xml">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>703wQyWkDv0B8oRhtugHKevCq9eN9jpSxV5Qeq7Dr6ppK7FOHk8Au0LMU50/KY8Kmapbi7VU0pXg
+KxrgpzTTLQ==</DigestValue>
+</Reference>
+<Reference URI="css%2Fstyle.css">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>aTWobekcw/SeqDdoVK2EySvJrzPH9aHIvQwXu87ln35tyuFPvC8iSuy/nUvG7+QyYS5OpNud7zYT
+cXBf2gcBzg==</DigestValue>
+</Reference>
+<Reference URI="icon.png">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>Y3dQSrPw2x7paApmBVfRajMw0+RSooquXAif+Zkmn77NY5OdUYz2ngKIWtzpUQHwgtsKgvxS9Cvg
+l7LLDuCr3g==</DigestValue>
+</Reference>
+<Reference URI="images%2Fwallpaper.jpg">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>u4ficjjNiHQUEhMnpt2Saeu9t9eczyVU0XyzOkdLKWlBM7CytM+yPNmqRlVDzS/BNl15B5APvCr0
+n893ui4eFA==</DigestValue>
+</Reference>
+<Reference URI="index.html">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>IC6NsHi5jq2wOpBfPSJBrMTNASM7hAJJDClsPqmlnHMGliRj6gavyJ1DSxYHpA3R8eAlHAD4OYDV
+EmgWW+L0AA==</DigestValue>
+</Reference>
+<Reference URI="js%2Fmain.js">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>1R/7RXAiUDPFr1caWArVT6LFbozRi10KR43DnPll8y9juypqae5E/3BsmtrelRYzL2+adAtIe8Hi
+Jha+Xyw/hA==</DigestValue>
+</Reference>
+<Reference URI="server.js">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>qSAuukiJt5Qxtkow48db4oa20usmsDR3DB4PTs5msZlt1rd81sgZJ/vIF+8u0s0KXu0ZbW1ZuIO1
+ynCY+4SfSw==</DigestValue>
+</Reference>
+<Reference URI="tizen_web_project.yaml">
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>fzLAP7mkVcB33mzeuhxg8si9BZUwk8x5b0p8BQ+bg8u4Irbj+XSjf5JccLsRkhQnLutuHJuIJUec
+OucP4yrbgA==</DigestValue>
+</Reference>
+<Reference URI="#prop">
+<Transforms>
+<Transform Algorithm="http://www.w3.org/2006/12/xml-c14n11"></Transform>
+</Transforms>
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"></DigestMethod>
+<DigestValue>aXbSAVgmAz0GsBUeZ1UmNDRrxkWhDUVGb45dZcNRq429wX3X+x6kaXT3NdNDTSNVTU+ypkysPMGv
+QY10fG1EWQ==</DigestValue>
+</Reference>
+</SignedInfo>
+<SignatureValue>
+a2wlt/W8IUdtN399KpocqWPkGuHHnp/mvdQRQUl2odd6iTVrYPy2uW5N567QSgKI7lMBCIpHADGv
+zobBM1ppffMK/pQcawUXQpqgN9A2QVBcFWjntxw9PodvLLCRjB/c7d6Wr0ldYIZDTl65xgkIO//v
+13v7fG9uJQ01Kb1dGJwNNquf/BXkL6ElxP+Aq/nABf6az9C7NBxf+4LG9eE0uzKz0zj2QhP8LsYN
+GoA2CPFxsmVIHFpvB9H7h+a17VdiMK2oS1hgT0EZNzIhHlZCqLqMIPn5fPrkLjG6z8oJa7XwjP9z
+NMWjgktAwNCYDAaLM3b48BrUsSmnsHRfSqqsbg==
+</SignatureValue>
+<KeyInfo>
+<X509Data>
+<X509Certificate>
+MIIEdjCCAl6gAwIBAgIIfkIt7QJ2OTgwDQYJKoZIhvcNAQELBQAwgZIxCzAJBgNVBAYTAktSMRow
+GAYDVQQIDBFSZXB1YmxpYyBvZiBLb3JlYTETMBEGA1UEBwwKU3V3b24gQ2l0eTEmMCQGA1UECgwd
+U2Ftc3VuZyBFbGVjdHJvbmljcyBDby4sIEx0ZC4xCzAJBgNVBAsMAlZEMR0wGwYDVQQDDBRTYW1z
+dW5nIFZEIEF1dGhvciBDQTAeFw0yNjA3MDkyMjQ0NDRaFw0yNzA3MDkyMjQ0NDRaMEcxCTAHBgNV
+BAYTADEJMAcGA1UECBMAMQkwBwYDVQQHEwAxCTAHBgNVBAoTADEJMAcGA1UECxMAMQ4wDAYDVQQD
+EwVMZWxlczCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBALDtY43HHR8fapx3tkCR3O30
+r/95sZEVkidBiCeYTdIN83yFHMGaQ7PH1imDufLvx5/eI7Avs0z4HQ6+nXb2RnWNfVPM0UcYles+
+Vkf30VCC30NUMwePVMEj17ociscmoxrEhrVsJcZhaMgAbGUbYrQyD+qRKqwOm41t5goGkmQ8sqnu
+EfQrqeDbMEH2wbIccafxtz6qssQT9bdj+cB6gHGBZX8Yc6pp7khnQ+eJYIK5cLjaWHsLfbrhvxnh
+wrNmFvBWkT7FGuBvBByQE090FzX58S5l1hM01bjYgFYrqFUlMssEnSSrXSKBn1RgiAuIVmEXqBSi
+uYmaGk2cG8pAXSMCAwEAAaMaMBgwCQYDVR0TBAIwADALBgNVHQ8EBAMCB4AwDQYJKoZIhvcNAQEL
+BQADggIBAE7bOcyq4TNlCEt56CVJd3F/R/7OksIYgfZQb+lOoQlbmIifeu680yNNqZWalHw8MxFf
+zLmvqda+8sZ4uFrzruKvqK/tRjVGx32KZNbVL6/irC+criJkfZketuMDsCH7LUXSSY+vVme2vSFp
+RfbDYYo5fGkw3xPnjEYhE6/HTUfjOL1w8h/6LJDaL7+24yRhYipts6BzkxmIvzb3jriGp9Y3cZZ7
+aMlgNPXb1QBOZnId68z1cwahzK1UeLIJRfEZESrTQQPVofyXLObCcGSSDJyWYkEVygWiuJ6QTace
+yikOhlXJ2t7Ax3+JmMCddNVXoJxyJoTsN1LBR1LQrNZUyhD3moVRBE8wnRVNOQKbuv4XRTq1SCzT
+NH5UgBbqU1T80nJdqclvxUqt79v5psFx+u8xJMQQ1FfVMxkJFu3EQalqL6zR31xFLFB1YfYp/Yks
+JYdnd2z8OQ3Hr6G6m2pM1EMm2B5RDTRZhSmGXzTztc5csWREzD0qDiL7xDvPs2ybRHW5tyzwWg2N
+OosMzm+lzLsdq2tkeCSIe3zJftY0DJ1fB1V5MOF9WNt0ICQoU7Uy1SZM0QxO5dQLNn5Ye46I4lJl
+KYp6q7Y6rWplDxYeBA6VlZNRPDmi4BkrjQAufKSRFjHH3AuIA+yAi85WID/sBpIStVIGFfnUWbJz
+H+tb7au5
+</X509Certificate>
+<X509Certificate>
+MIIEfzCCA2egAwIBAgIEaFN6QzANBgkqhkiG9w0BAQ0FADBeMRowGAYDVQQKDBFUaXplbiBBc3Nv
+Y2lhdGlvbjEaMBgGA1UECwwRVGl6ZW4gQXNzb2NpYXRpb24xJDAiBgNVBAMMG1RpemVuIERldmVs
+b3BlcnMgUm9vdCBDbGFzczAeFw0yNTA2MTkwNDI2MzhaFw00MDA2MTkwNDI2MzhaMIGSMQswCQYD
+VQQGEwJLUjEaMBgGA1UECAwRUmVwdWJsaWMgb2YgS29yZWExEzARBgNVBAcMClN1d29uIENpdHkx
+JjAkBgNVBAoMHVNhbXN1bmcgRWxlY3Ryb25pY3MgQ28uLCBMdGQuMQswCQYDVQQLDAJWRDEdMBsG
+A1UEAwwUU2Ftc3VuZyBWRCBBdXRob3IgQ0EwggIiMA0GCSqGSIb3DQEBAQUAA4ICDwAwggIKAoIC
+AQCNLJUDeRdCsRgFNc0VW3Jwx1V/H9EcNmuA0RwLqyJyurv0pRyClBShiPBBnJP+rt91k9zhqpTp
+5r/8xUnIWyyuCd7PassOp4po3ZiLv/0yFclSjIpYIOHYyIHZkamCm6+L5fSmOzXnzwRId/1rb2LK
+uz9AP3Hk9I0TSYxlSFbz0jkbAxvcGgrZA6siohXUwKRxWfhZTpPQsWd9ZtNRQmg6XYouK9h06TxJ
+8mYHIpvaDwfnxFPtYdAjljCAjUr/UdNPKnC13JCWTCDQXK5ZPSbLxQZD5tDbZSw7kjXFGIHts8bQ
+DN2knMqal1dzZjpa5pvrRiWeimg59duMMKzs8l96Hap+13ND6+sN+0gvFc4JuzBUoqRaQqW/WHl7
+d1+ySC0z2KUhc4bRUK28rT8fWJ0YkDpxjTvxuM6qdaDnraPnJO6Cze1MoD7yCDcLkWUmMOv8yxD1
+cpZcWN7ZMlUzKt73TqHce9zxkvo5QB3VsXPC8H5LP32vRB03XBhqL6yDDejioyEtpgn3WOdkHz6s
+JqTvoKe8fSoEa+S6SXctsVBI5RMToq9q20rNjCSVGur56WVc8jkXuc3RSxgFzMx3RVunfy12hQnb
+FTWPwfPFS+YO/eHC2w6O9nB9sm7lHsm+PPc5Nrxty7AS/qVvwLPlkgDwPF7U4LT90ycz+wYHC8LI
+RwIDAQABoxAwDjAMBgNVHRMEBTADAQH/MA0GCSqGSIb3DQEBDQUAA4IBAQBNSFmmWl9AjcxAyNWQ
+BlO8/Wrc70MlB2JpZ55Vuw2e8rQvWmBC5SjNRHmIu57HgMMGuj0oudCjH/fUkIIk4XC8DMAj82wU
+MPKHaihDzylEtj4Otti1SNNjdCIvVPJg3FzcqWR/8xxrYrfoAWsS2eTTFpx2Ogc3n4XevbwfDPQi
+WZhE88cbuzWcHIBbwRVU4kjEdFXcsuj6hLijMXkd/BFgtUOhpo+5H3OnLKdl9yjovOP9A4H3/Ip1
+ptM7QskVNjLdgJ8wSzZvFSVrYL7Oft82Jy86eKrQ9kDg46qaDbBfUzRs8akbSfImsskYO97EB+GX
+btx92EBhBSHFKe/GAM0p
+</X509Certificate>
+</X509Data>
+</KeyInfo>
+<Object Id="prop"><SignatureProperties xmlns:dsp="http://www.w3.org/2009/xmldsig-properties"><SignatureProperty Id="profile" Target="#AuthorSignature"><dsp:Profile URI="http://www.w3.org/ns/widgets-digsig#profile"></dsp:Profile></SignatureProperty><SignatureProperty Id="role" Target="#AuthorSignature"><dsp:Role URI="http://www.w3.org/ns/widgets-digsig#role-author"></dsp:Role></SignatureProperty><SignatureProperty Id="identifier" Target="#AuthorSignature"><dsp:Identifier></dsp:Identifier></SignatureProperty></SignatureProperties></Object>
+</Signature>
